@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Web Sekolah</title>
+  <meta name="description" content="Profil dan informasi resmi sekolah" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            'inter': ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            primary: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <header class="bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm border-b border-gray-200 dark:border-gray-700 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a class="flex items-center gap-3 font-bold text-gray-900 dark:text-white hover:-translate-y-0.5 transition-transform duration-200" href="#home" aria-label="Beranda">
+          <img src="https://dummyimage.com/48x48/3b82f6/ffffff&text=S" alt="Logo Sekolah" class="w-11 h-11 rounded-xl shadow-lg shadow-blue-500/10 hover:shadow-blue-500/20 transition-shadow duration-200" />
+          <span class="text-lg tracking-wide">SEKOLAH NEGERI CONTOH</span>
+        </a>
+        <div class="flex items-center gap-2">
+          <button class="nav-toggle md:hidden bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 shadow-md shadow-blue-500/8 hover:-translate-y-0.5 hover:shadow-lg transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+        </div>
+          <nav class="site-nav hidden md:block" aria-label="Navigasi utama">
+            <ul class="flex gap-4 items-center">
+              <li><a href="#profil" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Profil</a></li>
+              <li><a href="#akademik" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Akademik</a></li>
+              <li><a href="#berita" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Berita</a></li>
+              <li><a href="#fasilitas" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Fasilitas</a></li>
+              <li><a href="#kesiswaan" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Kesiswaan</a></li>
+              <li><a href="#layanan" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Layanan</a></li>
+              <li><a href="#galeri" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Galeri</a></li>
+              <li><a href="#kontak" class="inline-block px-4 py-2 text-gray-700 dark:text-gray-300 rounded-lg hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/15 transition-all duration-200 active:translate-y-0.5">Kontak</a></li>
+              <li class="ml-2">
+                <!-- Dark Mode Toggle Switch -->
+                <button class="dark-toggle relative inline-flex h-6 w-11 items-center rounded-full bg-gray-200 dark:bg-gray-700 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2" aria-label="Toggle mode gelap" title="Mode gelap">
+                  <span class="inline-block h-4 w-4 transform rounded-full bg-white shadow-lg transition-transform duration-200 translate-x-0.5 dark:translate-x-5"></span>
+                </button>
+              </li>
+            </ul>
+          </nav>
+        <!-- Mobile Navigation -->
+        <nav class="site-nav-mobile absolute top-16 left-0 right-0 bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700 shadow-lg hidden md:hidden" aria-label="Navigasi mobile">
+          <ul class="flex flex-col">
+            <li><a href="#profil" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Profil</a></li>
+            <li><a href="#akademik" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Akademik</a></li>
+            <li><a href="#berita" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Berita</a></li>
+            <li><a href="#fasilitas" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Fasilitas</a></li>
+            <li><a href="#kesiswaan" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Kesiswaan</a></li>
+            <li><a href="#layanan" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Layanan</a></li>
+            <li><a href="#galeri" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Galeri</a></li>
+            <li><a href="#kontak" class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white transition-all duration-200">Kontak</a></li>
+            <li class="px-4 py-3 border-t border-gray-200 dark:border-gray-700">
+              <div class="flex items-center justify-between">
+                <span class="text-gray-700 dark:text-gray-300">Mode Gelap</span>
+                <button class="dark-toggle relative inline-flex h-6 w-11 items-center rounded-full bg-gray-200 dark:bg-gray-700 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2" aria-label="Toggle mode gelap" title="Mode gelap">
+                  <span class="inline-block h-4 w-4 transform rounded-full bg-white shadow-lg transition-transform duration-200 translate-x-0.5 dark:translate-x-5"></span>
+                </button>
+              </div>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="py-14 bg-gradient-to-b from-blue-50 to-white dark:from-gray-900 dark:to-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-8 items-center">
+          <div class="space-y-6">
+            <h1 class="text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white leading-tight">Selamat Datang di Sekolah Negeri Contoh</h1>
+            <p class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed">Mencetak generasi berkarakter, berprestasi, dan berwawasan global.</p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#ppdb" class="inline-flex items-center justify-center px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold rounded-lg shadow-lg shadow-blue-500/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-blue-500/30 transition-all duration-200 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2">PPDB Online</a>
+              <a href="#akademik" class="inline-flex items-center justify-center px-6 py-3 border-2 border-blue-500 text-blue-500 dark:text-blue-400 font-semibold rounded-lg hover:bg-blue-500 hover:text-white hover:-translate-y-0.5 transition-all duration-200 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2">Informasi Akademik</a>
+            </div>
+          </div>
+          <div class="lg:order-first" aria-hidden="true">
+            <img src="https://dummyimage.com/640x360/e9ecef/495057&text=Foto+Sekolah" alt="Foto sekolah" class="w-full rounded-2xl shadow-xl shadow-blue-500/15" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profil" class="py-14 dark:bg-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Profil Sekolah</h2>
+        <div class="grid lg:grid-cols-2 gap-8 mb-8">
+          <div class="space-y-4">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Sejarah Sekolah</h3>
+            <p class="text-gray-600 dark:text-gray-300 leading-relaxed">Didirikan pada tahun 1985, Sekolah Negeri Contoh telah menjadi pusat pendidikan berkualitas yang berkomitmen pada pengembangan karakter dan kompetensi abad 21.</p>
+          </div>
+          <div class="space-y-4">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Visi dan Misi</h3>
+            <ul class="space-y-2 pl-5">
+              <li class="flex items-start gap-2">
+                <span class="text-blue-500 mt-1">✓</span>
+                <span class="text-gray-600 dark:text-gray-300"><strong>Visi:</strong> Menjadi sekolah unggul, berkarakter, dan berprestasi.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-500 mt-1">✓</span>
+                <span class="text-gray-600 dark:text-gray-300"><strong>Misi:</strong> Mewujudkan pembelajaran aktif, inovatif, dan berorientasi pada siswa.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <span class="text-blue-500 mt-1">✓</span>
+                <span class="text-gray-600 dark:text-gray-300"><strong>Misi:</strong> Mengembangkan budaya literasi, numerasi, dan profil pelajar Pancasila.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div class="space-y-4">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Struktur Organisasi</h3>
+            <ul class="space-y-3">
+              <li class="flex justify-between items-center py-2 border-b border-gray-100 dark:border-gray-700">
+                <span class="font-semibold text-gray-900 dark:text-white">Kepala Sekolah</span>
+                <span class="text-gray-600 dark:text-gray-300">Drs. Ahmad Santoso</span>
+              </li>
+              <li class="flex justify-between items-center py-2 border-b border-gray-100 dark:border-gray-700">
+                <span class="font-semibold text-gray-900 dark:text-white">Wakil Kepala</span>
+                <span class="text-gray-600 dark:text-gray-300">Siti Rahma, M.Pd</span>
+              </li>
+              <li class="flex justify-between items-center py-2 border-b border-gray-100 dark:border-gray-700">
+                <span class="font-semibold text-gray-900 dark:text-white">Dewan Guru</span>
+                <span class="text-gray-600 dark:text-gray-300">45 guru</span>
+              </li>
+              <li class="flex justify-between items-center py-2">
+                <span class="font-semibold text-gray-900 dark:text-white">Tenaga Kependidikan</span>
+                <span class="text-gray-600 dark:text-gray-300">15 staf</span>
+              </li>
+            </ul>
+          </div>
+          <div class="space-y-4">
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">Data Akreditasi</h3>
+            <div class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm">
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="font-semibold text-gray-900 dark:text-white">Status</span>
+                  <span class="text-green-600 dark:text-green-400 font-semibold">Terakreditasi A</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-semibold text-gray-900 dark:text-white">Nomor SK</span>
+                  <span class="text-gray-600 dark:text-gray-300">123/AKR/2024</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="font-semibold text-gray-900 dark:text-white">Tahun</span>
+                  <span class="text-gray-600 dark:text-gray-300">2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="akademik" class="py-14 bg-gray-50 dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Informasi Akademik</h2>
+        <div class="tabs" data-tabs>
+          <div class="flex flex-wrap gap-2 mb-6" role="tablist" aria-label="Akademik Tabs">
+            <button class="tab active px-4 py-2 border border-gray-200 dark:border-gray-700 rounded-lg bg-gradient-to-r from-blue-500 to-purple-600 text-white font-medium hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" role="tab" aria-selected="true" data-tab="kurikulum">Kurikulum</button>
+            <button class="tab px-4 py-2 border border-gray-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" role="tab" aria-selected="false" data-tab="jadwal">Jadwal Pelajaran</button>
+            <button class="tab px-4 py-2 border border-gray-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" role="tab" aria-selected="false" data-tab="kalender">Kalender Akademik</button>
+            <button class="tab px-4 py-2 border border-gray-200 dark:border-gray-700 rounded-lg bg-white dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-medium hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" role="tab" aria-selected="false" data-tab="mapel">Mata Pelajaran & Program</button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel active bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm" id="kurikulum" role="tabpanel">
+              <p class="text-gray-600 dark:text-gray-300 mb-4">Sekolah menerapkan Kurikulum Merdeka dengan penekanan pada projek penguatan profil pelajar Pancasila (P5).</p>
+              <ul class="space-y-2 pl-5">
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-500 mt-1">✓</span>
+                  <span class="text-gray-600 dark:text-gray-300">Mapel wajib dan pilihan sesuai minat bakat.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-500 mt-1">✓</span>
+                  <span class="text-gray-600 dark:text-gray-300">Penilaian autentik: formatif dan sumatif.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-500 mt-1">✓</span>
+                  <span class="text-gray-600 dark:text-gray-300">Ko-kurikuler: literasi, numerasi, dan teknologi.</span>
+                </li>
+              </ul>
+            </div>
+            <div class="tab-panel bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm" id="jadwal" role="tabpanel" hidden>
+              <div class="overflow-x-auto">
+                <table class="w-full border-collapse">
+                  <thead>
+                    <tr class="bg-gray-50 dark:bg-gray-700">
+                      <th class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-left font-semibold text-gray-900 dark:text-white">Hari</th>
+                      <th class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-left font-semibold text-gray-900 dark:text-white">Jam</th>
+                      <th class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-left font-semibold text-gray-900 dark:text-white">Kelas X</th>
+                      <th class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-left font-semibold text-gray-900 dark:text-white">Kelas XI</th>
+                      <th class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-left font-semibold text-gray-900 dark:text-white">Kelas XII</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr class="hover:bg-gray-50 dark:hover:bg-gray-700">
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Senin</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">07.00-12.30</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Matematika</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Fisika</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Biologi</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 dark:hover:bg-gray-700">
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Selasa</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">07.00-12.30</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">B. Indonesia</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Kimia</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Ekonomi</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 dark:hover:bg-gray-700">
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Rabu</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">07.00-12.30</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Sejarah</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Geografi</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Sosiologi</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 dark:hover:bg-gray-700">
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Kamis</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">07.00-12.30</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Informatika</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Matematika</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">B. Inggris</td>
+                    </tr>
+                    <tr class="hover:bg-gray-50 dark:hover:bg-gray-700">
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Jumat</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">07.00-11.00</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Olahraga</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Seni Budaya</td>
+                      <td class="border border-gray-200 dark:border-gray-600 px-4 py-3 text-gray-700 dark:text-gray-300">Prakarya</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div class="tab-panel bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm" id="kalender" role="tabpanel" hidden>
+              <ul class="space-y-3">
+                <li class="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <span class="font-bold text-blue-500 min-w-[3rem]">Jan</span>
+                  <span class="text-gray-700 dark:text-gray-300">Awal Semester Genap</span>
+                </li>
+                <li class="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <span class="font-bold text-blue-500 min-w-[3rem]">Mar</span>
+                  <span class="text-gray-700 dark:text-gray-300">Ujian Tengah Semester</span>
+                </li>
+                <li class="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <span class="font-bold text-blue-500 min-w-[3rem]">Jun</span>
+                  <span class="text-gray-700 dark:text-gray-300">Penilaian Akhir Tahun</span>
+                </li>
+                <li class="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <span class="font-bold text-blue-500 min-w-[3rem]">Jul</span>
+                  <span class="text-gray-700 dark:text-gray-300">Penerimaan Peserta Didik Baru</span>
+                </li>
+                <li class="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <span class="font-bold text-blue-500 min-w-[3rem]">Sep</span>
+                  <span class="text-gray-700 dark:text-gray-300">Ujian Tengah Semester</span>
+                </li>
+                <li class="flex items-center gap-3 p-3 bg-gray-50 dark:bg-gray-700 rounded-lg border-l-4 border-blue-500">
+                  <span class="font-bold text-blue-500 min-w-[3rem]">Des</span>
+                  <span class="text-gray-700 dark:text-gray-300">Penilaian Akhir Semester</span>
+                </li>
+              </ul>
+            </div>
+            <div class="tab-panel bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm" id="mapel" role="tabpanel" hidden>
+              <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Mata Pelajaran</h4>
+                  <ul class="space-y-2">
+                    <li class="text-gray-600 dark:text-gray-300">Matematika</li>
+                    <li class="text-gray-600 dark:text-gray-300">Bahasa Indonesia</li>
+                    <li class="text-gray-600 dark:text-gray-300">Bahasa Inggris</li>
+                    <li class="text-gray-600 dark:text-gray-300">IPA/IPS</li>
+                    <li class="text-gray-600 dark:text-gray-300">Informatika</li>
+                  </ul>
+                </div>
+                <div class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Program Unggulan</h4>
+                  <ul class="space-y-2">
+                    <li class="text-gray-600 dark:text-gray-300">Kelas Riset</li>
+                    <li class="text-gray-600 dark:text-gray-300">Robotik</li>
+                    <li class="text-gray-600 dark:text-gray-300">Debat Bahasa Inggris</li>
+                    <li class="text-gray-600 dark:text-gray-300">Olimpiade Sains</li>
+                  </ul>
+                </div>
+                <div class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm">
+                  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">BK & Konseling</h4>
+                  <p class="text-gray-600 dark:text-gray-300">Dukungan konseling akademik dan karier untuk semua siswa.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="berita" class="py-14 dark:bg-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Berita & Pengumuman</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-200">
+            <span class="inline-block bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs font-medium px-2.5 py-0.5 rounded-full mb-4">Kegiatan</span>
+            <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Perayaan Hari Pendidikan Nasional</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">Upacara dan pentas seni oleh siswa-siswi berprestasi.</p>
+            <small class="text-gray-500 dark:text-gray-400 text-sm">Diposting: 02 Mei 2025</small>
+          </article>
+          <article class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-200">
+            <span class="inline-block bg-yellow-100 dark:bg-yellow-900 text-yellow-800 dark:text-yellow-200 text-xs font-medium px-2.5 py-0.5 rounded-full mb-4">Pengumuman</span>
+            <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Jadwal Ujian Akhir Semester</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">UAS dilaksanakan pada 10-17 Juni 2025. Mohon persiapan.</p>
+            <small class="text-gray-500 dark:text-gray-400 text-sm">Diposting: 20 Mei 2025</small>
+          </article>
+          <article class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl p-6 shadow-sm hover:-translate-y-1 hover:shadow-lg transition-all duration-200">
+            <span class="inline-block bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 text-xs font-medium px-2.5 py-0.5 rounded-full mb-4">Prestasi</span>
+            <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Juara 1 OSN Tingkat Kota</h3>
+            <p class="text-gray-600 dark:text-gray-300 mb-4">Tim sains sekolah meraih juara pada bidang Matematika.</p>
+            <small class="text-gray-500 dark:text-gray-400 text-sm">Diposting: 12 April 2025</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="fasilitas" class="py-14 bg-gray-50 dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Fasilitas Sekolah</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-4 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">
+            <img src="https://dummyimage.com/300x180/dbe4ff/1f3c88&text=Ruang+Kelas" alt="Ruang kelas" class="w-full rounded-lg mb-3" />
+            <h4 class="text-lg font-semibold mb-2">Ruang Kelas</h4>
+            <p class="text-sm">Nyaman, ber-AC, proyektor, dan kursi ergonomis.</p>
+          </div>
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-4 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">
+            <img src="https://dummyimage.com/300x180/d1e7dd/0f5132&text=Laboratorium" alt="Laboratorium" class="w-full rounded-lg mb-3" />
+            <h4 class="text-lg font-semibold mb-2">Laboratorium</h4>
+            <p class="text-sm">Lab Sains, Komputer, dan Bahasa yang lengkap.</p>
+          </div>
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-4 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">
+            <img src="https://dummyimage.com/300x180/fff3cd/664d03&text=Perpustakaan" alt="Perpustakaan" class="w-full rounded-lg mb-3" />
+            <h4 class="text-lg font-semibold mb-2">Perpustakaan</h4>
+            <p class="text-sm">Koleksi buku dan ruang baca modern.</p>
+          </div>
+          <div class="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-4 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">
+            <img src="https://dummyimage.com/300x180/f8d7da/842029&text=Olahraga" alt="Sarana olahraga" class="w-full rounded-lg mb-3" />
+            <h4 class="text-lg font-semibold mb-2">Olahraga & Ekstrakurikuler</h4>
+            <p class="text-sm">Lapangan, aula, dan klub ekstrakurikuler aktif.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kesiswaan" class="py-14 dark:bg-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Kesiswaan</h2>
+        <div class="bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-600 rounded-xl overflow-hidden shadow-sm" data-accordion>
+          <div class="accordion-item border-b border-gray-200 dark:border-gray-600">
+            <button class="accordion-header w-full text-left p-4 bg-white dark:bg-gray-700 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2 font-semibold">Organisasi Siswa (OSIS & Ekstrakurikuler)</button>
+            <div class="accordion-panel p-4 bg-gray-50 dark:bg-gray-800 hidden">
+              <ul class="space-y-2">
+                <li class="text-gray-700 dark:text-gray-300">OSIS</li>
+                <li class="text-gray-700 dark:text-gray-300">Pramuka</li>
+                <li class="text-gray-700 dark:text-gray-300">Paskibra</li>
+                <li class="text-gray-700 dark:text-gray-300">Basket, Futsal, Badminton</li>
+                <li class="text-gray-700 dark:text-gray-300">PMR & KIR</li>
+              </ul>
+            </div>
+          </div>
+          <div class="accordion-item border-b border-gray-200 dark:border-gray-600">
+            <button class="accordion-header w-full text-left p-4 bg-white dark:bg-gray-700 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2 font-semibold">Prestasi Siswa</button>
+            <div class="accordion-panel p-4 bg-gray-50 dark:bg-gray-800 hidden">
+              <div class="grid lg:grid-cols-2 gap-6">
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Daftar Prestasi</h4>
+                  <ul class="space-y-2 pl-5">
+                    <li class="flex items-start gap-2">
+                      <span class="text-blue-500 mt-1">✓</span>
+                      <span class="text-gray-600 dark:text-gray-300">Juara 1 OSN Matematika Tingkat Kota (2025) - Tim Olimpiade</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-blue-500 mt-1">✓</span>
+                      <span class="text-gray-600 dark:text-gray-300">Gold Medal Lomba Robotik Nasional (2025) - Klub Robotik</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-blue-500 mt-1">✓</span>
+                      <span class="text-gray-600 dark:text-gray-300">Juara Umum Debat Bahasa Inggris Provinsi (2024) - Tim Debat</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-blue-500 mt-1">✓</span>
+                      <span class="text-gray-600 dark:text-gray-300">Best Speaker Lomba Pidato Bahasa Indonesia (2024) - Ananda Fitri</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-blue-500 mt-1">✓</span>
+                      <span class="text-gray-600 dark:text-gray-300">Juara 2 Futsal Pelajar se-Kota (2024) - Tim Futsal</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                      <span class="text-blue-500 mt-1">✓</span>
+                      <span class="text-gray-600 dark:text-gray-300">Harapan 1 Karya Ilmiah Remaja (2024) - KIR</span>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold text-gray-900 dark:text-white mb-4">Galeri Prestasi</h4>
+                  <div class="grid grid-cols-2 gap-3" data-gallery>
+                    <img src="https://dummyimage.com/300x200/b6d4fe/0d6efd&text=OSN+Matematika" alt="Juara 1 OSN Matematika 2025" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 transition-transform duration-200" />
+                    <img src="https://dummyimage.com/300x200/cfe2ff/3a0ca3&text=Robotik+Emas" alt="Gold Medal Robotik Nasional 2025" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 transition-transform duration-200" />
+                    <img src="https://dummyimage.com/300x200/d8f3dc/2d6a4f&text=Debat+Provinsi" alt="Juara Umum Debat Bahasa Inggris 2024" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 transition-transform duration-200" />
+                    <img src="https://dummyimage.com/300x200/ffe3e3/c1121f&text=Pidato+Terbaik" alt="Best Speaker Pidato 2024" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 transition-transform duration-200" />
+                    <img src="https://dummyimage.com/300x200/fff3cd/664d03&text=Futsal+Juara+2" alt="Juara 2 Futsal Pelajar 2024" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 transition-transform duration-200" />
+                    <img src="https://dummyimage.com/300x200/d1e7dd/0f5132&text=KIR+Harapan+1" alt="Harapan 1 KIR 2024" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 transition-transform duration-200" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header w-full text-left p-4 bg-white dark:bg-gray-700 hover:bg-gradient-to-r hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/20 transition-all duration-150 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2 font-semibold">Tata Tertib Sekolah</button>
+            <div class="accordion-panel p-4 bg-gray-50 dark:bg-gray-800 hidden">
+              <ul class="space-y-2 pl-5">
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-500 mt-1">✓</span>
+                  <span class="text-gray-600 dark:text-gray-300">Hadir tepat waktu dan berpakaian rapi.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-500 mt-1">✓</span>
+                  <span class="text-gray-600 dark:text-gray-300">Menjaga kebersihan dan ketertiban.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-blue-500 mt-1">✓</span>
+                  <span class="text-gray-600 dark:text-gray-300">Mematuhi etika pergaulan dan sopan santun.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="layanan" class="py-14 bg-gray-50 dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Layanan Online</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <a id="ppdb" class="block bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" href="#" data-open-modal="ppdb">
+            <h3 class="text-lg font-semibold mb-2">PPDB Online</h3>
+            <p class="text-sm mb-4">Formulir pendaftaran siswa baru secara daring.</p>
+            <small class="text-gray-500 dark:text-gray-400">Segera hadir</small>
+          </a>
+          <a class="block bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" href="#" data-open-modal="elearning">
+            <h3 class="text-lg font-semibold mb-2">E-Learning</h3>
+            <p class="text-sm mb-4">Akses materi dan tugas pembelajaran.</p>
+            <small class="text-gray-500 dark:text-gray-400">Segera hadir</small>
+          </a>
+          <a class="block bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" href="#" data-open-modal="nilai">
+            <h3 class="text-lg font-semibold mb-2">Sistem Nilai & Rapor</h3>
+            <p class="text-sm mb-4">Lihat nilai dan rapor secara online.</p>
+            <small class="text-gray-500 dark:text-gray-400">Segera hadir</small>
+          </a>
+          <a class="block bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl p-6 shadow-sm hover:bg-gradient-to-br hover:from-blue-500 hover:to-purple-600 hover:text-white hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/35 focus-visible:ring-offset-2" href="#" data-open-modal="presensi">
+            <h3 class="text-lg font-semibold mb-2">Presensi Siswa</h3>
+            <p class="text-sm mb-4">Pencatatan kehadiran siswa secara daring.</p>
+            <small class="text-gray-500 dark:text-gray-400">Segera hadir</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="py-14 dark:bg-gray-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Galeri</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4" data-gallery>
+          <img src="https://dummyimage.com/300x200/ced4da/495057&text=Kegiatan+1" alt="Kegiatan 1" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 hover:shadow-lg transition-all duration-200" />
+          <img src="https://dummyimage.com/300x200/b6d4fe/0d6efd&text=Kegiatan+2" alt="Kegiatan 2" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 hover:shadow-lg transition-all duration-200" />
+          <img src="https://dummyimage.com/300x200/cfe2ff/3a0ca3&text=Kegiatan+3" alt="Kegiatan 3" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 hover:shadow-lg transition-all duration-200" />
+          <img src="https://dummyimage.com/300x200/d8f3dc/2d6a4f&text=Kegiatan+4" alt="Kegiatan 4" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 hover:shadow-lg transition-all duration-200" />
+          <img src="https://dummyimage.com/300x200/ffe3e3/c1121f&text=Kegiatan+5" alt="Kegiatan 5" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 hover:shadow-lg transition-all duration-200" />
+          <img src="https://dummyimage.com/300x200/fde2e4/590d22&text=Kegiatan+6" alt="Kegiatan 6" class="w-full h-32 object-cover rounded-lg cursor-pointer hover:scale-105 hover:shadow-lg transition-all duration-200" />
+        </div>
+        <div class="fixed inset-0 bg-black/70 flex items-center justify-center p-6 z-50 hidden" data-lightbox>
+          <button class="absolute top-4 right-4 text-white text-3xl w-10 h-10 bg-white/20 rounded-full hover:bg-white/30 transition-colors duration-200" aria-label="Tutup">×</button>
+          <img alt="" class="max-w-full max-h-full rounded-xl shadow-2xl" />
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="py-14 bg-gray-50 dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Kontak & Lokasi</h2>
+        <div class="grid lg:grid-cols-2 gap-8">
+          <div class="space-y-6">
+            <div>
+              <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">Alamat</h3>
+              <p class="text-gray-600 dark:text-gray-300">Jl. Pendidikan No. 123, Kota Pelajar 12345</p>
+            </div>
+            <div>
+              <p class="text-gray-600 dark:text-gray-300 mb-2"><strong>Telepon</strong>: (021) 123-4567</p>
+              <p class="text-gray-600 dark:text-gray-300"><strong>Email</strong>: info@sekolahcontoh.sch.id</p>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-3">Peta Lokasi</h3>
+            <div class="relative aspect-video rounded-xl overflow-hidden border border-gray-200 dark:border-gray-700">
+              <iframe title="Peta Google" src="https://maps.google.com/maps?q=Jakarta&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="absolute inset-0 w-full h-full border-0"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modals Layanan -->
+  <div class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" id="modal-ppdb" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/50" data-close-modal></div>
+    <div class="relative bg-white dark:bg-gray-800 rounded-2xl w-full max-w-lg p-6 shadow-2xl">
+      <button class="absolute top-3 right-3 w-8 h-8 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors duration-200" aria-label="Tutup" data-close-modal>×</button>
+      <h3 id="ppdb-title" class="text-xl font-semibold text-gray-900 dark:text-white mb-6">PPDB Online</h3>
+      <form id="form-ppdb" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Nama Lengkap</label>
+          <input name="nama" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email</label>
+          <input type="email" name="email" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Asal Sekolah</label>
+          <input name="asal" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">No. HP Orang Tua</label>
+          <input name="hp" required pattern="[0-9+\-\s]+" class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold py-3 rounded-lg hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">Kirim Pendaftaran</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" id="modal-elearning" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/50" data-close-modal></div>
+    <div class="relative bg-white dark:bg-gray-800 rounded-2xl w-full max-w-lg p-6 shadow-2xl">
+      <button class="absolute top-3 right-3 w-8 h-8 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors duration-200" aria-label="Tutup" data-close-modal>×</button>
+      <h3 id="el-title" class="text-xl font-semibold text-gray-900 dark:text-white mb-6">Masuk E‑Learning</h3>
+      <form id="form-elearning" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">NIS/NIP</label>
+          <input name="user" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Kata Sandi</label>
+          <input type="password" name="pass" required minlength="4" class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold py-3 rounded-lg hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">Masuk</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" id="modal-nilai" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/50" data-close-modal></div>
+    <div class="relative bg-white dark:bg-gray-800 rounded-2xl w-full max-w-lg p-6 shadow-2xl">
+      <button class="absolute top-3 right-3 w-8 h-8 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors duration-200" aria-label="Tutup" data-close-modal>×</button>
+      <h3 id="nilai-title" class="text-xl font-semibold text-gray-900 dark:text-white mb-6">Cek Nilai/Rapor</h3>
+      <form id="form-nilai" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">NIS</label>
+          <input name="nis" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Tanggal Lahir</label>
+          <input type="date" name="dob" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold py-3 rounded-lg hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">Lihat Nilai</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" id="modal-presensi" aria-hidden="true">
+    <div class="absolute inset-0 bg-black/50" data-close-modal></div>
+    <div class="relative bg-white dark:bg-gray-800 rounded-2xl w-full max-w-lg p-6 shadow-2xl">
+      <button class="absolute top-3 right-3 w-8 h-8 rounded-full border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 transition-colors duration-200" aria-label="Tutup" data-close-modal>×</button>
+      <h3 id="absen-title" class="text-xl font-semibold text-gray-900 dark:text-white mb-6">Presensi Siswa</h3>
+      <form id="form-presensi" class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">NIS</label>
+          <input name="nis" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Kode Kelas</label>
+          <input name="kelas" required class="w-full border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/35 focus:border-blue-500" />
+        </div>
+        <button type="submit" class="w-full bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold py-3 rounded-lg hover:-translate-y-0.5 hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-200 active:translate-y-0.5">Kirim Presensi</button>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Toast Notifikasi -->
+  <div class="fixed left-1/2 transform -translate-x-1/2 bottom-6 bg-gradient-to-r from-blue-500 to-purple-600 text-white px-4 py-3 rounded-xl shadow-lg shadow-blue-500/25 z-50 hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-700 py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-gray-500 dark:text-gray-400 text-sm">© <span id="year"></span> Sekolah Negeri Contoh. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

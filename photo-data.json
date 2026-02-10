@@ -1,0 +1,28 @@
+{
+  "gallery": [
+    { "id": 1, "src": "images/kegiatan11.jpg", "alt": "Kegiatan 1", "title": "Kegiatan 1", "description": "Deskripsi kegiatan sekolah 1" },
+    { "id": 2, "src": "images/kegiatan22.jpg", "alt": "Kegiatan 2", "title": "Kegiatan 2", "description": "Deskripsi kegiatan sekolah 2" },
+    { "id": 3, "src": "images/kegiatan33.jpg", "alt": "Kegiatan 3", "title": "Kegiatan 3", "description": "Deskripsi kegiatan sekolah 3" },
+    { "id": 4, "src": "images/kegiatan44.jpg", "alt": "Kegiatan 4", "title": "Kegiatan 4", "description": "Deskripsi kegiatan sekolah 4" },
+    { "id": 5, "src": "images/kegiatan55.jpg", "alt": "Kegiatan 5", "title": "Kegiatan 5", "description": "Deskripsi kegiatan sekolah 5" },
+    { "id": 6, "src": "images/kegiatan66.jpg", "alt": "Kegiatan 6", "title": "Kegiatan 6", "description": "Deskripsi kegiatan sekolah 6" }
+  ],
+  "facilities": [
+    { "id": 7, "src": "images/ruangankelas.jpg", "alt": "Ruang Kelas", "title": "Ruang Kelas", "description": "Nyaman, ber-AC, proyektor, dan kursi ergonomis." },
+    { "id": 8, "src": "images/lab.jpg", "alt": "Laboratorium", "title": "Laboratorium", "description": "Lab Sains, Komputer, dan Bahasa yang lengkap." },
+    { "id": 9, "src": "images/perpus.jpg", "alt": "Perpustakaan", "title": "Perpustakaan", "description": "Koleksi buku dan ruang baca modern." },
+    { "id": 10, "src": "images/olahraga.png", "alt": "Sarana Olahraga", "title": "Sarana Olahraga", "description": "Lapangan olahraga dan fasilitas lengkap." }
+  ],
+  "achievements": [
+    { "id": 11, "src": "images/prestasi1.jpeg", "alt": "Juara 1 OSN Matematika 2025", "title": "Juara 1 OSN Matematika 2025", "description": "Prestasi membanggakan di Olimpiade Sains Nasional" },
+    { "id": 12, "src": "images/prestasi2.jpg", "alt": "Gold Medal Robotik Nasional 2025", "title": "Gold Medal Robotik Nasional 2025", "description": "Medali emas di kompetisi robotik tingkat nasional" },
+    { "id": 13, "src": "images/prestasi3.webp", "alt": "Juara Umum Debat Bahasa Inggris 2024", "title": "Juara Umum Debat Bahasa Inggris 2024", "description": "Tim debat bahasa Inggris terbaik se-provinsi" },
+    { "id": 14, "src": "images/prestasi4.jpeg", "alt": "Best Speaker Pidato 2024", "title": "Best Speaker Pidato 2024", "description": "Pembicara terbaik dalam lomba pidato bahasa Indonesia" },
+    { "id": 15, "src": "images/futsal-juara2.jpg", "alt": "Juara 2 Futsal Pelajar 2024", "title": "Juara 2 Futsal Pelajar 2024", "description": "Prestasi membanggakan di kompetisi futsal pelajar" },
+    { "id": 16, "src": "images/kir-harapan1.jpg", "alt": "Harapan 1 KIR 2024", "title": "Harapan 1 KIR 2024", "description": "Karya Ilmiah Remaja mendapat penghargaan harapan 1" }
+  ],
+  "main": [
+    { "id": 17, "src": "images/logo.png", "alt": "Logo Sekolah", "title": "Logo Sekolah", "description": "Logo resmi sekolah" },
+    { "id": 18, "src": "images/fotosekolah.jpg", "alt": "Foto Sekolah", "title": "Foto Sekolah", "description": "Foto utama sekolah" }
+  ]
+}
